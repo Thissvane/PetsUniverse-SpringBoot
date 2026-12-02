@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Disponibilidad')}"></head>
+<head th:replace="~{fragments/layout :: head('Disponibilidad')}"><title>Disponibilidad | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -27,7 +27,7 @@
       </div>
       <div class="mb-3">
         <label class="form-label" for="veterinarioId">Veterinario asignado</label>
-        <select class="form-select" th:field="*{veterinarioId}" required>
+        <select id="veterinarioId" class="form-select" th:field="*{veterinarioId}" required>
           <option value="">Selecciona un veterinario</option>
           <option th:each="v : ${veterinarios}" th:value="${v.idVeterinario}" th:text="|${v.usuario.nombre} ${v.usuario.apellido} — ${v.numLicencia}|">Veterinario</option>
         </select>

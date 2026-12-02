@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Notificación')}"></head>
+<head th:replace="~{fragments/layout :: head('Notificación')}"><title>Notificación | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -13,17 +13,17 @@
     <input type="hidden" th:field="*{idNotificacion}">
       <div class="mb-3">
         <label class="form-label" for="asunto">Asunto</label>
-        <input type="text" class="form-control" th:field="*{asunto}" th:errorclass="is-invalid" maxlength="200" required>
+        <input id="asunto" type="text" class="form-control" th:field="*{asunto}" th:errorclass="is-invalid" maxlength="200" required>
         <div class="invalid-feedback" th:errors="*{asunto}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="mensaje">Mensaje</label>
-        <input type="text" class="form-control" th:field="*{mensaje}" th:errorclass="is-invalid" maxlength="255" required>
+        <input id="mensaje" type="text" class="form-control" th:field="*{mensaje}" th:errorclass="is-invalid" maxlength="255" required>
         <div class="invalid-feedback" th:errors="*{mensaje}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="tipoNotificacion.idTipoNotificacion">Tipo de notificación</label>
-        <select class="form-select" th:field="*{tipoNotificacion.idTipoNotificacion}" th:errorclass="is-invalid" required>
+        <select id="tipoNotificacion.idTipoNotificacion" class="form-select" th:field="*{tipoNotificacion.idTipoNotificacion}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${tiposNotificacion}" th:value="${x.idTipoNotificacion}" th:text="${x.nombreTipo}"></option>
         </select>
@@ -31,7 +31,7 @@
       </div>
       <div class="mb-3">
         <label class="form-label" for="cita.idCita">Cita</label>
-        <select class="form-select" th:field="*{cita.idCita}" th:errorclass="is-invalid" required>
+        <select id="cita.idCita" class="form-select" th:field="*{cita.idCita}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${citas}" th:value="${x.idCita}" th:text="${'Cita #' + x.idCita + ' - ' + x.fecha}"></option>
         </select>

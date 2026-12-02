@@ -1285,8 +1285,8 @@ body.page-auth::after {
     width: 1.35rem;
     height: 1.35rem;
     background: #44e1d8;
-    -webkit-mask: url('/img/huella-gato.png') center / contain no-repeat;
-    mask: url('/img/huella-gato.png') center / contain no-repeat;
+    -webkit-mask: url('../img/huella-gato.png') center / contain no-repeat;
+    mask: url('../img/huella-gato.png') center / contain no-repeat;
     animation: spinPaw 1s linear infinite;
 }
 
@@ -1479,7 +1479,7 @@ body.page-auth::after {
 
 .password-strength-fill {
     height: 100%;
-    width: 0%;
+    width: 0;
     border-radius: 4px;
     transition: width 0.3s ease, background-color 0.3s ease;
 }
@@ -1596,7 +1596,7 @@ body.page-auth::after {
 
 .privacy-consent a:hover,
 .privacy-consent a:focus-visible {
-    color: var(--universe-blue, #12176a);
+    color: #12176a;
     text-decoration: underline;
 }
 

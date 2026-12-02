@@ -1,7 +1,6 @@
 package com.example.petsuniverse.service;
 
 import org.springframework.jdbc.core.JdbcTemplate;
-import org.springframework.jdbc.core.ResultSetExtractor;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -15,7 +14,7 @@ public class PreferenciaNotificacionService {
     public Preferencias consultar(Integer usuarioId) {
         try {
             return jdbc.query("select recibe_correo, recibe_whatsapp from usuario_preferencia_notificacion where usuario_id_usuario = ?",
-                    (ResultSetExtractor<Preferencias>) rs -> rs.next()
+                    rs -> rs.next()
                             ? new Preferencias(rs.getBoolean("recibe_correo"), rs.getBoolean("recibe_whatsapp"), true)
                             : new Preferencias(true, true, true), usuarioId);
         } catch (org.springframework.dao.DataAccessException ex) {

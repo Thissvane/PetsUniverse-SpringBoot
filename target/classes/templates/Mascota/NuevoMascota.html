@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Mascota')}"></head>
+<head th:replace="~{fragments/layout :: head('Mascota')}"><title>Mascota | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -13,17 +13,17 @@
     <input type="hidden" th:field="*{idMascota}">
       <div class="mb-3">
         <label class="form-label" for="nombre">Nombre</label>
-        <input type="text" class="form-control" th:field="*{nombre}" th:errorclass="is-invalid" maxlength="20" required>
+        <input id="nombre" type="text" class="form-control" th:field="*{nombre}" th:errorclass="is-invalid" maxlength="20" required>
         <div class="invalid-feedback" th:errors="*{nombre}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="peso">Peso (kg)</label>
-        <input type="number" class="form-control" th:field="*{peso}" th:errorclass="is-invalid" step="0.01" min="0" required>
+        <input id="peso" type="number" class="form-control" th:field="*{peso}" th:errorclass="is-invalid" step="0.01" min="0" required>
         <div class="invalid-feedback" th:errors="*{peso}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="usuario.idUsuario">Propietario</label>
-        <select class="form-select" th:field="*{usuario.idUsuario}" th:errorclass="is-invalid" required>
+        <select id="usuario.idUsuario" class="form-select" th:field="*{usuario.idUsuario}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${usuarios}" th:value="${x.idUsuario}" th:text="${x.nombre + ' ' + x.apellido}"></option>
         </select>
@@ -31,7 +31,7 @@
       </div>
       <div class="mb-3">
         <label class="form-label" for="raza.idRaza">Raza</label>
-        <select class="form-select" th:field="*{raza.idRaza}" th:errorclass="is-invalid" required>
+        <select id="raza.idRaza" class="form-select" th:field="*{raza.idRaza}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${razas}" th:value="${x.idRaza}" th:text="${x.nombreRaza}"></option>
         </select>

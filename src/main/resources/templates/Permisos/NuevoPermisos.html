@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Permiso')}"></head>
+<head th:replace="~{fragments/layout :: head('Permiso')}"><title>Permiso | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -13,12 +13,12 @@
     <input type="hidden" th:field="*{idPermisos}">
       <div class="mb-3">
         <label class="form-label" for="nombrePermisos">Nombre del permiso</label>
-        <input type="text" class="form-control" th:field="*{nombrePermisos}" th:errorclass="is-invalid" maxlength="45" required>
+        <input id="nombrePermisos" type="text" class="form-control" th:field="*{nombrePermisos}" th:errorclass="is-invalid" maxlength="45" required>
         <div class="invalid-feedback" th:errors="*{nombrePermisos}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="descripcion">Descripción</label>
-        <input type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45" required>
+        <input id="descripcion" type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45" required>
         <div class="invalid-feedback" th:errors="*{descripcion}"></div>
       </div>
     <div class="pu-admin-form-actions">

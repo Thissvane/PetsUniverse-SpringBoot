@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Estado de cita')}"></head>
+<head th:replace="~{fragments/layout :: head('Estado de cita')}"><title>Estado de cita | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -13,7 +13,7 @@
     <input type="hidden" th:field="*{idEstadoCita}">
       <div class="mb-3">
         <label class="form-label" for="nombreEstado">Nombre del estado</label>
-        <input type="text" class="form-control" th:field="*{nombreEstado}" th:errorclass="is-invalid" maxlength="40" required>
+        <input id="nombreEstado" type="text" class="form-control" th:field="*{nombreEstado}" th:errorclass="is-invalid" maxlength="40" required>
         <div class="invalid-feedback" th:errors="*{nombreEstado}"></div>
       </div>
     <div class="d-flex gap-2">

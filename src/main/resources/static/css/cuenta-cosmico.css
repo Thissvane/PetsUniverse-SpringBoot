@@ -14,7 +14,7 @@
     --pu-glass: rgba(255, 255, 255, .5);
     --pu-glass-strong: rgba(255, 255, 255, .72);
     --pu-glass-border: rgba(255, 255, 255, .75);
-    --pu-paw: url("/img/huella-gato.png");
+    --pu-paw: url("../img/huella-gato.png");
 }
 
 /* --------------------------------------------------------------------------
@@ -192,7 +192,7 @@ body.pu-account-page {
     background-color: #7772df;
     background-image:
             linear-gradient(165deg, rgba(229, 239, 255, .10), rgba(197, 207, 255, .14)),
-            url("/img/admin-panel-space-bg.png");
+            url("../img/admin-panel-space-bg.png");
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
@@ -610,7 +610,7 @@ body.pu-account-page .pu-page-heading p,body.pu-account-page .pu-page-heading .p
 .landing-page .services-section .row { max-width:1050px;margin-inline:auto; }
 .landing-page .services-section .service-card-pro { background:#fff;border-color:rgba(255,255,255,.95); }
 .landing-page .services-section .service-card-pro .card-img-wrapper img { width:100%;height:clamp(180px,20vw,260px);object-fit:cover; }
-body.pu-profile-page { background-color:#8ca9ec!important;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('/img/admin-panel-space-bg.png')!important;background-size:cover!important;background-position:center top!important;background-attachment:fixed!important; }
+body.pu-profile-page { background-color:#8ca9ec!important;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('../img/admin-panel-space-bg.png')!important;background-size:cover!important;background-position:center top!important;background-attachment:fixed!important; }
 body.pu-profile-page::before { display:block!important; }
 .pu-cuenta-main { width:min(1120px,100%);padding:clamp(1rem,2.4vw,1.7rem) clamp(.85rem,2.5vw,1.2rem) 2.2rem; }
 .pu-perfil-hero,.pu-info-card { border-radius:28px; }
@@ -695,7 +695,7 @@ body.pu-profile-page::before { display:block!important; }
 body.pu-account-page .form-switch .form-check-input { width:2.35rem;height:1.25rem; }
 body.pu-account-page .pu-button-gold:hover { color:#1e2856;background:linear-gradient(120deg,#ffd65a,#ffbd32); }
 /* Ajustes finales de escala y superficies del área de clientes. */
-body.pu-account-page:not(.account-home-page):not(.pu-profile-page) { background-image:linear-gradient(rgba(231,240,255,.12),rgba(224,232,255,.15)),url('/img/admin-panel-space-bg.png'); }
+body.pu-account-page:not(.account-home-page):not(.pu-profile-page) { background-image:linear-gradient(rgba(231,240,255,.12),rgba(224,232,255,.15)),url('../img/admin-panel-space-bg.png'); }
 .pu-cuenta-main { font-size:.94rem; }
 .pu-page-hero { min-height:112px;padding:1rem clamp(1rem,2.2vw,1.6rem); }
 .pu-page-hero h1 { font-size:clamp(1.55rem,2.7vw,2rem); }
@@ -819,8 +819,8 @@ body.account-home-page #servicios.services-section .custom-service-pills { margi
 @media(max-width:575.98px){.pu-perfil-hero{padding:1rem}.pu-info-head{gap:.65rem}.pu-info-head h2{font-size:1.08rem}.pu-appointments-hero::after{display:none}.pu-history-card,.pu-request-card{padding:1rem!important}.pu-appointment-count{padding:.4rem .7rem;font-size:.76rem}}
 
 /* Perfil profesional del veterinario */
-.pu-vet-page { min-height:100vh;color:#15285f;background-color:#8ca9ec;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('/img/admin-panel-space-bg.png');background-size:cover;background-position:center top;background-attachment:fixed; }
-body.pu-vet-profile-page { background-color:#8ca9ec!important;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('/img/admin-panel-space-bg.png')!important;background-size:cover!important;background-position:center top!important;background-repeat:no-repeat!important;background-attachment:fixed!important; }
+.pu-vet-page { min-height:100vh;color:#15285f;background-color:#8ca9ec;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('../img/admin-panel-space-bg.png');background-size:cover;background-position:center top;background-attachment:fixed; }
+body.pu-vet-profile-page { background-color:#8ca9ec!important;background-image:linear-gradient(rgba(226,237,255,.14),rgba(223,232,255,.16)),url('../img/admin-panel-space-bg.png')!important;background-size:cover!important;background-position:center top!important;background-repeat:no-repeat!important;background-attachment:fixed!important; }
 .pu-vet-main { max-width:1240px;padding-top:clamp(1.4rem,3vw,2.6rem);padding-bottom:3rem; }
 .pu-vet-page-heading { display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem; }
 .pu-vet-page-heading h1 { margin:0;color:#101d60;font-size:clamp(1.65rem,3vw,2.25rem);font-weight:800; }

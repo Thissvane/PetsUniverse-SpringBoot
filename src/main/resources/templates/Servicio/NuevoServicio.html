@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Servicio')}"></head>
+<head th:replace="~{fragments/layout :: head('Servicio')}"><title>Servicio | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -19,7 +19,7 @@
       </div>
       <div class="mb-3">
         <label class="form-label" for="descripcion">Descripción breve</label>
-        <input type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45" placeholder="Descripción visible para los usuarios" required>
+        <input id="descripcion" type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45" placeholder="Descripción visible para los usuarios" required>
         <div class="invalid-feedback" th:errors="*{descripcion}"></div>
       </div>
       <div class="mb-3">
@@ -30,21 +30,21 @@
       </div>
       <div class="mb-3">
         <label class="form-label" for="precio">Precio (COP)</label>
-        <input type="number" class="form-control" th:field="*{precio}" th:errorclass="is-invalid" step="0.01" min="0" required>
+        <input id="precio" type="number" class="form-control" th:field="*{precio}" th:errorclass="is-invalid" step="0.01" min="0" required>
         <div class="invalid-feedback" th:errors="*{precio}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="duracionEstimada">Duración estimada (min)</label>
-        <input type="number" class="form-control" th:field="*{duracionEstimada}" th:errorclass="is-invalid" min="1" required>
+        <input id="duracionEstimada" type="number" class="form-control" th:field="*{duracionEstimada}" th:errorclass="is-invalid" min="1" required>
         <div class="invalid-feedback" th:errors="*{duracionEstimada}"></div>
       </div>
       <div class="form-check form-switch pu-service-state mb-3">
-        <input type="checkbox" class="form-check-input" th:field="*{estado}">
-        <label class="form-check-label" th:for="${#ids.prev('estado')}">Activo</label>
+        <input id="estado" type="checkbox" class="form-check-input" th:field="*{estado}">
+        <label class="form-check-label" for="estado">Activo</label>
       </div>
       <div class="mb-3">
         <label class="form-label" for="tipoServicio.idTipoServicio">Tipo de servicio</label>
-        <select class="form-select" th:field="*{tipoServicio.idTipoServicio}" th:errorclass="is-invalid" required>
+        <select id="tipoServicio.idTipoServicio" class="form-select" th:field="*{tipoServicio.idTipoServicio}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${tiposServicio}" th:value="${x.idTipoServicio}" th:text="${x.descripcion}"></option>
         </select>

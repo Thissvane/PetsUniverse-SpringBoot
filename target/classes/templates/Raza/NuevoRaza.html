@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" xmlns:th="http://www.thymeleaf.org">
-<head th:replace="~{fragments/layout :: head('Raza')}"></head>
+<head th:replace="~{fragments/layout :: head('Raza')}"><title>Raza | Pets Universe</title></head>
 <body class="admin-layout">
 <th:block th:replace="~{fragments/layout :: adminSidebar}"></th:block>
 
@@ -13,17 +13,17 @@
     <input type="hidden" th:field="*{idRaza}">
       <div class="mb-3">
         <label class="form-label" for="nombreRaza">Nombre de la raza</label>
-        <input type="text" class="form-control" th:field="*{nombreRaza}" th:errorclass="is-invalid" maxlength="45" required>
+        <input id="nombreRaza" type="text" class="form-control" th:field="*{nombreRaza}" th:errorclass="is-invalid" maxlength="45" required>
         <div class="invalid-feedback" th:errors="*{nombreRaza}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="descripcion">Descripción</label>
-        <input type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45">
+        <input id="descripcion" type="text" class="form-control" th:field="*{descripcion}" th:errorclass="is-invalid" maxlength="45">
         <div class="invalid-feedback" th:errors="*{descripcion}"></div>
       </div>
       <div class="mb-3">
         <label class="form-label" for="especie.idEspecie">Especie</label>
-        <select class="form-select" th:field="*{especie.idEspecie}" th:errorclass="is-invalid" required>
+        <select id="especie.idEspecie" class="form-select" th:field="*{especie.idEspecie}" th:errorclass="is-invalid" required>
           <option value="">Seleccione...</option>
           <option th:each="x : ${especies}" th:value="${x.idEspecie}" th:text="${x.nombreEspecie}"></option>
         </select>

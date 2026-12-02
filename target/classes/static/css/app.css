@@ -366,7 +366,7 @@ body { font-family: Poppins, sans-serif; }
 .admin-main.admin-content:not(.pu-admin-dashboard) {
   min-height: 100vh;
   background-color: #dceaff;
-  background-image: url("/img/admin-cosmic-bg.svg");
+  background-image: url("../img/admin-panel-space-bg.png");
   background-position: center bottom;
   background-repeat: no-repeat;
   background-size: cover;
@@ -415,7 +415,7 @@ body { font-family: Poppins, sans-serif; }
 .pu-admin-list-heading-copy .pu-admin-heading-underline { width: 72px; }
 .admin-content.pu-admin-dashboard {
   min-height: calc(100vh - 76px);
-  background: #dceaff url("/img/admin-cosmic-bg.svg") center bottom / cover no-repeat !important;
+  background: #dceaff url("../img/admin-panel-space-bg.png") center bottom / cover no-repeat !important;
 }
 .admin-topbar .admin-page-subtitle::after {
   display: block;
